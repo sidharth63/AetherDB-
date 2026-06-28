@@ -1,0 +1,90 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #09090b;
+  --surface: #111827;
+  --surface-2: #1f2937;
+  --sidebar: #0f172a;
+
+  --primary: #5b8cff;
+  --secondary: #8b5cf6;
+  --success: #22c55e;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+
+  --text: #f8fafc;
+  --text-muted: #94a3b8;
+
+  --border: rgba(255,255,255,0.08);
+}
+
+@layer base {
+
+*{
+  @apply m-0 p-0 box-border;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Inter',sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+
+button{
+  @apply transition-all duration-200;
+}
+
+input,
+textarea,
+select{
+  @apply outline-none;
+}
+
+::-webkit-scrollbar{
+  width:8px;
+}
+
+::-webkit-scrollbar-track{
+  background:#09090b;
+}
+
+::-webkit-scrollbar-thumb{
+  background:#2d3748;
+  border-radius:999px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+  background:#475569;
+}
+
+}
+
+@layer components{
+
+.glass{
+  @apply bg-white/5 backdrop-blur-xl border border-white/10;
+}
+
+.card{
+  @apply glass rounded-2xl p-6 shadow-xl;
+}
+
+.page{
+  @apply min-h-screen bg-[#09090b] text-white;
+}
+
+.gradient-text{
+  @apply bg-gradient-to-r from-blue-400 via-indigo-400 to-violet-400 bg-clip-text text-transparent;
+}
+
+}
