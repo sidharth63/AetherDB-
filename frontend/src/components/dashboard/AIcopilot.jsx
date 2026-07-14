@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { useNavigate } from "react-router-dom";
 import {
   Sparkles,
   ArrowRight,
@@ -26,6 +27,8 @@ const suggestions = [
 ];
 
 export default function AICopilot() {
+  const navigate = useNavigate();
+
   return (
     <motion.div
       initial={{ opacity: 0, y: 22 }}
@@ -98,7 +101,7 @@ export default function AICopilot() {
 
             </div>
 
-            <Button>
+            <Button onClick={() => navigate("/chat")}>
               Open AI Assistant
               <ArrowRight size={18} />
             </Button>
@@ -120,10 +123,15 @@ export default function AICopilot() {
 
                 return (
                   <motion.button
-                    whileHover={{
-                      y: -4,
-                    }}
                     key={item.text}
+                    whileHover={{ y: -4 }}
+                    onClick={() =>
+                      navigate("/chat", {
+                        state: {
+                          prompt: item.text,
+                        },
+                      })
+                    }
                     className="group rounded-2xl border border-white/10 bg-white/[0.04] p-5 text-left transition-all duration-300 hover:border-blue-500/30 hover:bg-white/[0.06]"
                   >
 

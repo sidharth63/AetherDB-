@@ -42,7 +42,8 @@ app.include_router(auth_router)
 app.include_router(database_router)
 app.include_router(chat_router)
 app.include_router(admin_router)
-
+from app.api import chat
+app.include_router(chat.router)
 
 @app.get("/")
 async def root():

@@ -1,22 +1,31 @@
 import axios from "axios";
+import { Session } from "../utils/session";
 
 const api = axios.create({
-  baseURL: "http://127.0.0.1:8000",
-  timeout: 15000,
-  headers: {
-    "Content-Type": "application/json",
-  },
+  baseURL: "http://localhost:8000",
+  timeout: 10000,
 });
 
-api.interceptors.request.use(
-  (config) => config,
-  (error) => Promise.reject(error)
-);
+api.interceptors.request.use((config) => {
+  const token = Session.getToken();
+
+  if (token) {
+    config.headers.Authorization = `Bearer ${token}`;
+  }
+
+  return config;
+});
 
 api.interceptors.response.use(
   (response) => response,
+
   (error) => {
-    console.error(error);
+    if (error.response?.status === 401) {
+      Session.clear();
+
+      window.location.href = "/login";
+    }
+
     return Promise.reject(error);
   }
 );

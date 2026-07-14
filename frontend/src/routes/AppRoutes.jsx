@@ -1,3 +1,4 @@
+import AIAssistant from "../pages/AIAssistant";
 import { Routes, Route, Navigate } from "react-router-dom";
 
 import AppLayout from "../layouts/AppLayout";
@@ -6,11 +7,26 @@ import Dashboard from "../pages/Dashboard";
 import Upload from "../pages/Upload";
 import SchemaExplorer from "../pages/SchemaExplorer";
 import SQLPlayground from "../pages/SQLPlayground";
+import Login from "../pages/Login/Login";
+
+import ProtectedRoute from "./ProtectedRoute";
 
 export default function AppRoutes() {
   return (
     <Routes>
-      <Route path="/" element={<AppLayout />}>
+
+      {/* Login */}
+      <Route path="/login" element={<Login />} />
+
+      {/* Protected Application */}
+      <Route
+        path="/"
+        element={
+          <ProtectedRoute>
+            <AppLayout />
+          </ProtectedRoute>
+        }
+      >
         <Route index element={<Dashboard />} />
 
         <Route path="upload" element={<Upload />} />
@@ -21,14 +37,15 @@ export default function AppRoutes() {
 
         <Route path="history" element={<Dashboard />} />
 
-        <Route path="chat" element={<Dashboard />} />
+        <Route path="chat" element={<AIAssistant />} />
 
         <Route path="analytics" element={<Dashboard />} />
 
         <Route path="settings" element={<Dashboard />} />
       </Route>
 
-      <Route path="*" element={<Navigate to="/" replace />} />
+      <Route path="*" element={<Navigate to="/login" replace />} />
+
     </Routes>
   );
 }
