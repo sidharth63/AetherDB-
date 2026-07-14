@@ -2,15 +2,15 @@
 
 # 🚀 AetherDB
 
-### Modern SQLite Database Workspace
+### AI-Powered SQLite Database Workspace
 
-Upload • Explore • Query
+**Upload • Explore • Query • Analyze • Chat**
 
 Built with ❤️ by **Team Echelon**
 
 ---
 
-*A full-stack database workspace built to learn, explore and simplify SQLite database management.*
+*A modern full-stack database workspace that simplifies SQLite database management with an intuitive UI, powerful SQL tools, and an extensible AI-powered assistant.*
 
 </div>
 
@@ -18,11 +18,11 @@ Built with ❤️ by **Team Echelon**
 
 # 📖 About
 
-AetherDB is a full-stack web application that provides a modern interface for interacting with SQLite databases.
+AetherDB is a modern full-stack web application designed to simplify SQLite database management through an elegant web interface.
 
-The project was developed to understand real-world full-stack development by combining a React frontend with a FastAPI backend. Instead of relying on multiple tools, AetherDB allows users to upload databases, inspect schemas, execute SQL queries, and gradually introduce AI-assisted database exploration from a single workspace.
+Instead of switching between multiple database tools, AetherDB provides a unified workspace where users can upload SQLite databases, inspect schemas, browse tables, execute SQL queries, and interact with an AI-powered database assistant.
 
-This project represents our learning journey in building scalable applications while following clean architecture and modern UI practices.
+The project was built as part of our learning journey in modern full-stack development using React and FastAPI while following clean architecture, modular design, and scalable development practices.
 
 ---
 
@@ -37,27 +37,72 @@ This project represents our learning journey in building scalable applications w
 
 ---
 
-# ✨ Features Completed
+# ✨ Features
 
-- 📤 Upload SQLite databases
-- 🗄️ Schema Explorer
-- 📑 Browse tables and columns
-- 🔗 Relationship inspection
-- 💻 SQL Playground
-- ⚡ Execute SQL queries safely
-- 🌙 Modern responsive UI
-- 🔄 Frontend ↔ Backend integration
-- 🛠 REST API architecture using FastAPI
+## 🔐 Authentication
+
+- Secure Login Interface
+- JWT Authentication
+- Protected Routes
+- Session Management
+- Logout Functionality
 
 ---
 
-# 🚧 Features Under Development
+## 📂 Database Workspace
 
-- 🤖 AI Database Chat
-- 📜 Query History
+- 📤 Upload SQLite Databases
+- 🗄️ Schema Explorer
+- 📑 Browse Tables & Columns
+- 🔗 Relationship Inspection
+- 📊 Database Metadata Viewer
+
+---
+
+## 💻 SQL Playground
+
+- Execute SQL Queries
+- View Query Results
+- Error Handling
+- Safe Database Interaction
+
+---
+
+## 🤖 AI Copilot (Architecture Implemented)
+
+- AI Chat Interface
+- Agent-Based Backend Design
+- Tool Routing Architecture
+- Database Schema Understanding
+- SQL Generation Pipeline
+- Query Execution Tool
+- Data Explanation Module
+- Chart Generation Module
+- Flowchart Generation Module
+
+> **Note:** Core AI architecture is implemented. LLM integration and advanced conversational capabilities are currently being completed.
+
+---
+
+## 🎨 Modern User Interface
+
+- Responsive Dashboard
+- Sidebar Navigation
+- Dark Theme UI
+- Smooth User Experience
+- Modular React Components
+
+---
+
+# 🚧 Features In Progress
+
+- 🧠 AI Natural Language to SQL
 - 📊 Analytics Dashboard
-
-These features are planned for future updates as we continue improving the project.
+- 📜 Query History
+- 📈 Interactive Charts
+- 🔄 Streaming AI Responses
+- 📁 Multi Database Workspace
+- ☁ Cloud Database Support
 
 ---
 
@@ -72,6 +117,8 @@ These features are planned for future updates as we continue improving the proje
 - Axios
 - Framer Motion
 
+---
+
 ## Backend
 
 - FastAPI
@@ -79,6 +126,19 @@ These features are planned for future updates as we continue improving the proje
 - SQLAlchemy
 - Pydantic
 - Uvicorn
+- JWT Authentication
+
+---
+
+## AI Architecture
+
+- Agent-Based Design
+- Modular Tool Router
+- Schema Extraction
+- SQL Validation
+- Query Execution Engine
+- Chart Builder
+- Flowchart Generator
 
 ---
 
@@ -89,43 +149,82 @@ AetherDB
 │
 ├── backend
 │   ├── app
+│   │   ├── agents
 │   │   ├── api
-│   │   ├── services
-│   │   ├── repositories
-│   │   ├── storage
+│   │   ├── core
 │   │   ├── models
-│   │   └── core
+│   │   ├── repositories
+│   │   ├── services
+│   │   ├── storage
+│   │   ├── tools
+│   │   ├── utils
+│   │   └── schemas
 │   │
-│   └── data
+│   └── requirements.txt
 │
 ├── frontend
 │   ├── src
+│   │   ├── api
+│   │   ├── assets
 │   │   ├── components
-│   │   ├── pages
+│   │   ├── context
 │   │   ├── layouts
+│   │   ├── pages
 │   │   ├── routes
-│   │   └── services
+│   │   ├── services
+│   │   └── utils
 │
 └── README.md
 ```
 
 ---
 
-# 🎯 What AetherDB Can Do
+# 🚀 Current Capabilities
 
-✔ Upload SQLite databases
+✔ Secure User Authentication
 
-✔ Inspect database schemas
+✔ Upload SQLite Databases
 
-✔ View tables and columns
+✔ Explore Database Schema
 
-✔ Explore relationships
+✔ Browse Tables
 
-✔ Execute SQL queries
+✔ Execute SQL Queries
 
-✔ Connect frontend with backend APIs
+✔ AI Copilot Interface
 
-✔ Provide a clean and modern developer experience
+✔ Backend AI Agent Architecture
+
+✔ Tool-Based Query Processing
+
+✔ Modern Dashboard
+
+✔ REST API Integration
+
+---
+
+# 🧠 AI Architecture
+
+The AI Assistant follows a modular Agent + Tool architecture.
+
+```
+User
+   │
+   ▼
+AI Copilot
+   │
+   ▼
+Agent
+   │
+   ├── Schema Tool
+   ├── SQL Generator
+   ├── Query Executor
+   ├── Data Explainer
+   ├── Chart Generator
+   └── Flowchart Generator
+```
+
+This modular approach makes the assistant scalable and allows future tools to be integrated with minimal changes.
 
 ---
 
@@ -133,67 +232,76 @@ AetherDB
 
 Throughout this project we gained practical experience in:
 
-- Building REST APIs using FastAPI
-- Developing modern React applications
-- Component-based architecture
-- SQLite database management
-- API integration using Axios
-- Responsive UI design
-- Git & GitHub collaboration
-- Organizing scalable project structures
-- Debugging frontend and backend integration
+- Full Stack Development
+- FastAPI REST APIs
+- React Application Development
+- Authentication using JWT
+- SQLite Database Management
+- AI Agent Architecture
+- Tool-Based Backend Design
+- API Integration using Axios
+- Responsive UI Development
+- Component-Based Architecture
+- Git & GitHub Collaboration
+- Clean Project Architecture
+- Debugging Frontend & Backend Systems
 
 ---
 
 # 💡 Challenges We Faced
 
-Every project comes with its own challenges, and AetherDB was no different.
+Building AetherDB taught us much more than writing code.
 
 Some of the major challenges included:
 
-- Connecting the React frontend with the FastAPI backend
-- Managing uploaded databases
-- Rendering schemas dynamically
+- Designing scalable project architecture
+- Connecting React with FastAPI
+- Managing uploaded SQLite databases
+- Dynamic schema extraction
+- SQL validation and execution
+- Authentication flow
 - Designing reusable UI components
-- Handling SQL execution safely
-- Organizing the project into a scalable folder structure
-- Solving Git merge conflicts and version control issues
+- Building modular AI architecture
+- Git merge conflicts and version control
+- Maintaining clean folder organization
 
-Each challenge helped us understand the development process better and improved our problem-solving skills.
+Every challenge helped us become better developers and strengthened our understanding of real-world software development.
 
 ---
 
-# 🌱 Future Scope
+# 🌱 Future Roadmap
 
-Our next goals include:
+Our future goals include:
 
-- 🤖 AI-powered database assistant
+- 🤖 Complete AI Database Assistant
 - 💬 Natural Language to SQL
-- 📊 Analytics dashboard
-- 📜 Query history
-- 👤 User authentication
-- ☁ Multiple workspaces
-- 📈 Performance optimization
+- 📊 Intelligent Analytics Dashboard
+- 📈 Auto Chart Generation
+- 📜 Query History
+- 📁 Multi Workspace Support
+- ☁ Cloud Database Integration
+- 🔄 Streaming AI Responses
+- 🧠 Smarter Database Insights
 
 ---
 
 # ❤️ Our Journey
 
-AetherDB started as a simple idea—to create a better way to interact with SQLite databases while learning modern full-stack development.
+AetherDB started as a simple idea—to create a better way to interact with SQLite databases while learning modern software engineering.
 
-During this journey, we spent countless hours designing interfaces, writing APIs, debugging errors, connecting the frontend with the backend, restructuring folders, and continuously improving the overall experience.
+Over time, the project evolved from a basic database viewer into a complete full-stack workspace featuring authentication, schema exploration, SQL execution, modular backend architecture, and the foundation for an AI-powered database assistant.
 
-There are still a few features left to complete, including the AI Chat, Query History, and Analytics modules. Even so, we are proud of what we have built so far because every part of this project reflects our learning, teamwork, and persistence.
+This journey involved countless hours of designing interfaces, restructuring project architecture, debugging APIs, solving merge conflicts, improving code quality, and continuously refining the user experience.
 
-Rather than aiming for perfection, we focused on understanding the technologies, writing cleaner code, and building something meaningful that we can continue improving in the future.
+Although a few advanced AI capabilities are still under active development, the project already reflects our commitment to building scalable software while learning industry-standard technologies and development practices.
 
-We sincerely gave our best effort throughout this project, and every challenge made us better developers.
+Every feature represents not only code we wrote, but also the knowledge, teamwork, and persistence we gained throughout this journey.
 
 ---
 
 <div align="center">
 
-### Thank you for visiting our project ❤️
+## ❤️ Thank You for Visiting AetherDB
 
 **Built with dedication by Team Echelon**
 
