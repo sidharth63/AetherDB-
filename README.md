@@ -16,6 +16,50 @@ Built with ❤️ by **Team Echelon**
 
 ---
 
+## ⚡ Project at a glance
+
+<div align="center">
+
+![React](https://img.shields.io/badge/React-19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?style=flat-square&logo=fastapi&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![JWT](https://img.shields.io/badge/Auth-JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+
+**A single workspace for database exploration and SQL workflows.**
+
+</div>
+
+| Area | Current project documentation |
+|---|---|
+| Database workspace | SQLite upload, schema inspection, table browsing and metadata |
+| SQL playground | Query execution, results and error handling |
+| Authentication | JWT authentication and protected routes |
+| AI copilot | Modular agent/tool architecture documented; advanced LLM conversation features still in progress |
+| Team | Team Echelon |
+
+### Architecture
+
+```mermaid
+flowchart LR
+    U[User] --> FE[React workspace]
+    FE --> API[FastAPI services]
+    API --> AUTH[JWT authentication]
+    API --> DB[SQLite database operations]
+    API --> SCHEMA[Schema extraction]
+    API --> SQL[SQL validation and execution]
+    FE --> COP[AI Copilot interface]
+    COP --> AG[Agent and tool router]
+    AG --> SCHEMA
+    AG --> SQL
+    AG --> INS[Data explanation and chart tools]
+```
+
+> **Implementation status:** The README documents working authentication, SQLite upload, schema exploration and SQL execution. The AI Copilot's underlying architecture is documented; natural-language-to-SQL and several advanced features remain listed as work in progress.
+
+[**Explore the repository →**](https://github.com/sidharth63/AetherDB-)
+
+---
+
 # 📖 About
 
 AetherDB is a modern full-stack web application designed to simplify SQLite database management through an elegant web interface.
